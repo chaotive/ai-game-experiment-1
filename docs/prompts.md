@@ -1,0 +1,1 @@
+Please look at .png files on the public\assets folder and modify each image content on them, keeping the same format as star.png which should not be modified. Follow each filename to modify then with a meaningful visual change. The PNG files should remain renderable for the tech stack.
